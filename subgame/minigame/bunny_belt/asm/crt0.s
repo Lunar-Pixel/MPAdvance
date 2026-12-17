@@ -18,24 +18,21 @@ _02000004:
 	msr cpsr_fc, r0
 	ldr sp, _02000034 @ =gUnknown_03007F00
 	ldr r1, _0200003C @ =gUnknown_03007FFC
-	ldr r0, _02000040 @ =sub_02000048
+	ldr r0, _02000040 @ =interupt_main_02000048
 	str r0, [r1]
 	ldr r1, _02000044 @ =sub_0200392C
 	bx r1
-
-	arm_func_start sub_02000030
-sub_02000030: @ 0x02000030
 	b _02000004
 	.align 2, 0
 _02000034: .4byte gUnknown_03007F00
 _02000038: .4byte gUnknown_03007FA0
 _0200003C: .4byte gUnknown_03007FFC
-_02000040: .4byte sub_02000048
+_02000040: .4byte interupt_main_02000048
 _02000044: .4byte sub_0200392C
 
-	arm_func_start sub_02000048
-sub_02000048: @ 0x02000048
-	mov r3, #0x4000000
+	arm_func_start interupt_main_02000048
+interupt_main_02000048: @ 0x02000048
+	mov r3, #REG_BASE
 	add r3, r3, #0x200
 	ldr r2, [r3]
 	ldrh r1, [r3, #8]
@@ -119,23 +116,3 @@ sub_02000154: @ 0x02000154
 	bx lr
 	.align 2, 0
 _0200017C: .4byte gUnknown_03006040
-
-	arm_func_start sub_02000180
-sub_02000180: @ 0x02000180
-	push {r8, sb, sl, fp}
-	mov ip, #0x4000000
-	ldr fp, _020001BC @ =gUnknown_0202E880
-	add sl, fp, #0x28
-	mov sb, #1
-	mov r8, #0
-	strb r8, [ip, #0x208]
-	ldm sl, {r0, r1}
-	stm sl!, {r1}
-	stm sl!, {r0}
-	ldrb r0, [fp, #5]
-	strb r8, [fp, #5]
-	strb sb, [ip, #0x208]
-	pop {r8, sb, sl, fp}
-	bx lr
-	.align 2, 0
-_020001BC: .4byte gUnknown_0202E880

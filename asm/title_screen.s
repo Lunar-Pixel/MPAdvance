@@ -64,7 +64,7 @@ sub_080588F8: @ 0x080588F8
 	adds r1, r4, #0
 	bl DecompressData_08008374
 	adds r4, r4, r0
-	ldr r1, _08058B20 @ =0x080954C8
+	ldr r1, _08058B20 @ =gPtrTitleMenuOptionsPal_080954C8
 	ldr r6, _08058B24 @ =gUnknown_03004400
 	ldrb r0, [r6, #0x14]
 	lsls r0, r0, #2
@@ -74,7 +74,7 @@ sub_080588F8: @ 0x080588F8
 	bl LoadPalette_08008308
 	ldr r0, [r5]
 	str r4, [r0, #0x28]
-	ldr r1, _08058B2C @ =0x080954CC
+	ldr r1, _08058B2C @ =gPtrTitleMenuOptionsGFX_080954CC
 	ldrb r0, [r6, #0x14]
 	lsls r0, r0, #2
 	adds r0, r0, r1
@@ -82,7 +82,7 @@ sub_080588F8: @ 0x080588F8
 	adds r1, r4, #0
 	bl DecompressData_08008374
 	adds r4, r4, r0
-	ldr r1, _08058B30 @ =0x080954D8
+	ldr r1, _08058B30 @ =gPtrTitlePressStartPaletteAnimPtrs_080954D8
 	ldrb r0, [r6, #0x14]
 	lsls r0, r0, #2
 	adds r0, r0, r1
@@ -97,7 +97,7 @@ sub_080588F8: @ 0x080588F8
 	ldr r0, _08058B40 @ =0x080909B8
 	adds r1, r4, #0
 	bl DecompressData_08008374
-	ldr r1, _08058B44 @ =0x080943E8
+	ldr r1, _08058B44 @ =gPtrTitleLogoPal_080943E8
 	ldrb r0, [r6, #0x14]
 	lsls r0, r0, #2
 	adds r0, r0, r1
@@ -105,7 +105,7 @@ sub_080588F8: @ 0x080588F8
 	movs r1, #0xa0
 	lsls r1, r1, #0x13
 	bl LoadPalette_08008308
-	ldr r1, _08058B48 @ =0x080943EC
+	ldr r1, _08058B48 @ =gPtrTitleLogoGFX_080943EC
 	ldrb r0, [r6, #0x14]
 	lsls r0, r0, #2
 	adds r0, r0, r1
@@ -113,7 +113,7 @@ sub_080588F8: @ 0x080588F8
 	movs r1, #0xc0
 	lsls r1, r1, #0x13
 	bl DecompressData_08008374
-	ldr r1, _08058B4C @ =0x080943F0
+	ldr r1, _08058B4C @ =gPtrTitleLogoMap_080943F0
 	ldrb r0, [r6, #0x14]
 	lsls r0, r0, #2
 	adds r0, r0, r1
@@ -241,18 +241,18 @@ _08058B10: .4byte 0x0809B574
 _08058B14: .4byte 0x05000280
 _08058B18: .4byte 0x0809C0D4
 _08058B1C: .4byte 0x0808EE1C
-_08058B20: .4byte 0x080954C8
+_08058B20: .4byte gPtrTitleMenuOptionsPal_080954C8
 _08058B24: .4byte gUnknown_03004400
 _08058B28: .4byte 0x050002E0
-_08058B2C: .4byte 0x080954CC
-_08058B30: .4byte 0x080954D8
+_08058B2C: .4byte gPtrTitleMenuOptionsGFX_080954CC
+_08058B30: .4byte gPtrTitlePressStartPaletteAnimPtrs_080954D8
 _08058B34: .4byte 0x00000171
 _08058B38: .4byte 0x080906B0
 _08058B3C: .4byte 0x05000340
 _08058B40: .4byte 0x080909B8
-_08058B44: .4byte 0x080943E8
-_08058B48: .4byte 0x080943EC
-_08058B4C: .4byte 0x080943F0
+_08058B44: .4byte gPtrTitleLogoPal_080943E8
+_08058B48: .4byte gPtrTitleLogoGFX_080943EC
+_08058B4C: .4byte gPtrTitleLogoMap_080943F0
 _08058B50: .4byte 0x06003800
 _08058B54: .4byte gUnknown_030024E0
 _08058B58: .4byte 0x0808EDD4
@@ -271,7 +271,7 @@ _08058B84: .4byte sub_0805A41C
 	thumb_func_start sub_08058B88
 sub_08058B88: @ 0x08058B88
 	push {r4, lr}
-	ldr r1, _08058BF0 @ =0x080954D8
+	ldr r1, _08058BF0 @ =gPtrTitlePressStartPaletteAnimPtrs_080954D8
 	ldr r0, _08058BF4 @ =gUnknown_03004400
 	ldrb r0, [r0, #0x14]
 	lsls r0, r0, #2
@@ -313,7 +313,7 @@ sub_08058B88: @ 0x08058B88
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08058BF0: .4byte 0x080954D8
+_08058BF0: .4byte gPtrTitlePressStartPaletteAnimPtrs_080954D8
 _08058BF4: .4byte gUnknown_03004400
 _08058BF8: .4byte gUnknown_0300162C
 
@@ -340,7 +340,7 @@ sub_08058BFC: @ 0x08058BFC
 	ldrb r0, [r0, #6]
 	cmp r0, #0
 	bne _08058C66
-	ldr r5, _08058C50 @ =0x0808EE84
+	ldr r5, _08058C50 @ =gTitleScreenStateFuncs_0808EE84
 _08058C34:
 	ldr r1, [r4]
 	ldrh r0, [r1, #4]
@@ -354,7 +354,7 @@ _08058C34:
 	b _08058C58
 	.align 2, 0
 _08058C4C: .4byte gUnknown_0300162C
-_08058C50: .4byte 0x0808EE84
+_08058C50: .4byte gTitleScreenStateFuncs_0808EE84
 _08058C54:
 	subs r0, #1
 	strh r0, [r1, #4]
@@ -1872,7 +1872,7 @@ sub_08059880: @ 0x08059880
 	ldr r0, [r5]
 	movs r1, #0x10
 	ldrsh r0, [r0, r1]
-	ldr r1, _080598B8 @ =0x0808F0B0
+	ldr r1, _080598B8 @ =gUnknown_0808F0B0
 	lsls r4, r4, #2
 	adds r4, r4, r1
 	ldr r1, [r4]
@@ -1882,7 +1882,7 @@ sub_08059880: @ 0x08059880
 	bx r0
 	.align 2, 0
 _080598B4: .4byte gUnknown_0300162C
-_080598B8: .4byte 0x0808F0B0
+_080598B8: .4byte gUnknown_0808F0B0
 
 	thumb_func_start sub_080598BC
 sub_080598BC: @ 0x080598BC
@@ -1966,13 +1966,13 @@ sub_08059928: @ 0x08059928
 	adds r0, r4, #0
 	movs r1, #7
 	bl sub_08009AB4
-	ldr r1, _08059998 @ =0x080954D4
+	ldr r1, _08059998 @ =gPtrTitleSpriteAnimPtrs_080954D4
 	ldr r0, _0805999C @ =gUnknown_03004400
 	ldrb r0, [r0, #0x14]
 	lsls r0, r0, #2
 	adds r1, r0, r1
 	ldr r1, [r1]
-	ldr r2, _080599A0 @ =0x080954D0
+	ldr r2, _080599A0 @ =gPtrTitleSpriteOAMPtrs_080954D0
 	adds r0, r0, r2
 	ldr r2, [r0]
 	adds r0, r4, #0
@@ -1993,9 +1993,9 @@ sub_08059928: @ 0x08059928
 	bx r0
 	.align 2, 0
 _08059994: .4byte gUnknown_0300162C
-_08059998: .4byte 0x080954D4
+_08059998: .4byte gPtrTitleSpriteAnimPtrs_080954D4
 _0805999C: .4byte gUnknown_03004400
-_080599A0: .4byte 0x080954D0
+_080599A0: .4byte gPtrTitleSpriteOAMPtrs_080954D0
 _080599A4: .4byte sub_08059914
 
 	thumb_func_start sub_080599A8
@@ -2253,7 +2253,7 @@ _08059BA4:
 	adds r1, r1, r2
 	ldrb r1, [r1]
 	bl sub_08009AFC
-	ldr r1, _08059C0C @ =0x080954C8
+	ldr r1, _08059C0C @ =gPtrTitleMenuOptionsPal_080954C8
 	ldrb r0, [r4, #0x14]
 	lsls r0, r0, #2
 	adds r0, r0, r1
@@ -2285,7 +2285,7 @@ _08059BFC: .4byte gUnknown_0300162C
 _08059C00: .4byte 0x0808F0A4
 _08059C04: .4byte gUnknown_03004400
 _08059C08: .4byte 0x0808F09C
-_08059C0C: .4byte 0x080954C8
+_08059C0C: .4byte gPtrTitleMenuOptionsPal_080954C8
 _08059C10: .4byte 0x050002E0
 _08059C14: .4byte 0x0203A458
 _08059C18:

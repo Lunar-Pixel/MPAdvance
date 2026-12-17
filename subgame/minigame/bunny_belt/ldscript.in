@@ -7,12 +7,18 @@ SECTIONS
 	ALIGN(4)
 	{
 		asm/crt0.o(.text);
+		asm/multi_sio.o(.text);
 		src/rom0.o(.text);
 		asm/rom0.o(.text);
-		asm/rom4.o(.text);
-		asm/ecd_header_related.o(.text);
-		asm/decompression_related.o(.text);
+		asm/rom1.o(.text);
+		asm/common/minigame_common.o(.text);
+		src/common/ecd_header_related.o(.text);
+		asm/common/ecd_header_related.o(.text);
+		asm/common/decompression_related.o(.text);
+		src/common/minigame_common2.o(.text);
+		asm/common/minigame_common2.o(.text);
 		asm/rom7.o(.text);
+		src/rom8.o(.text);
 		asm/rom8.o(.text);
 		asm/libagbsyscall.o(.text);
 
@@ -134,7 +140,7 @@ SECTIONS
 		. = 0x0002E6B0; gUnknown_0202E6B0 = .;
 		. = 0x0002E6C8; gUnknown_0202E6C8 = .;
 		. = 0x0002E714; gUnknown_0202E714 = .;
-		. = 0x0002E880; gUnknown_0202E880 = .;
+		. = 0x0002E880; gMultiSioArea = .;
 		. = 0x0002EAC0; gUnknown_0202EAC0 = .;
 		. = 0x0002EAD0; gUnknown_0202EAD0 = .;
 		. = 0x00030000; gUnknown_02030000 = .;

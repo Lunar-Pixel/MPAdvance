@@ -1,4 +1,5 @@
 #include "global.h"
+#include "filepack.h"
 #include "gba/gba.h"
 
 void sub_020001C0(void) {

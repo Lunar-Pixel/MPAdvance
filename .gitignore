@@ -8,6 +8,8 @@ subgame/coin_game/*.lz
 subgame/koopa_kid/*.lz
 subgame/gaddget/*.lz
 subgame/*/*/src/*.s
+subgame/*/*/src/*/*.s
+subgame/*/*/*/src/*.s
 assets/*.bin
 assets/*/*.bin
 assets/*/*/*.bin

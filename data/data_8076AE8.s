@@ -2904,7 +2904,7 @@ gGameStateInitFuncs_0807F4C4:
 	.4byte sub_0802A03C  @ shroom city - map
 	.4byte sub_0802B67C  @ shroom city - quests menu
 	.4byte sub_0802CC2C  @ shroom city - characters menu
-	.4byte sub_0802E274  @ shroom city - character credits/diary? -- game shows what you did, no clue when this is used
+	.4byte sub_0802E274  @ shroom city - results -- game shows what you did
 	.4byte sub_08006B48  @ shroom city - quest building
 	.4byte sub_08019290  @ shroom city - quest game 
 	.4byte sub_0800C0F0  @ minigame attack
@@ -2948,10 +2948,336 @@ gGameStateInitFuncs_0807F4C4:
 
 	.GLOBAL game_data_0807f584
 game_data_0807f584:
-	.INCBIN "us_baserom.gba", 0x7f584, 0x87d60-0x7f584
+	.INCBIN "us_baserom.gba", 0x7f584, 0x7FBC8-0x7f584
 	
-	.GLOBAL gShroomSityStateTable_08087D60
-gShroomSityStateTable_08087D60:
+	.GLOBAL gUnknown_0807FBC8
+gUnknown_0807FBC8:
+	.4byte sub_0800A958
+	.4byte sub_0800A95C
+	.4byte sub_0800A978
+	.4byte sub_0800A994
+	.4byte sub_0800AA74
+
+	.GLOBAL gUnknown_0807FBDC
+gUnknown_0807FBDC:	
+	.INCBIN "us_baserom.gba", 0x7fbdc, 0x7fbec-0x7fbdc
+	
+	.GLOBAL gUnknown_0807FBEC
+gUnknown_0807FBEC:
+	.4byte sub_0800AD94
+	.4byte sub_0800AD98
+	.4byte sub_0800AE3C
+	.4byte sub_0800AEDC
+	.4byte sub_0800AF88
+
+	.GLOBAL gUnknown_0807FC00
+gUnknown_0807FC00:
+	.4byte gUnknown_03000FD0
+
+	.GLOBAL gUnknown_0807FC04
+gUnknown_0807FC04:
+	.4byte gUnknown_03000CE0
+
+	.GLOBAL gUnknown_0807FC08
+gUnknown_0807FC08:
+	.4byte sub_08007E64
+
+	.GLOBAL gUnknown_0807FC0C
+gUnknown_0807FC0C:
+	.4byte sub_08007E8C
+
+	.GLOBAL gUnknown_0807FC10
+gUnknown_0807FC10:
+	.4byte sub_08009F6C
+
+	.GLOBAL gUnknown_0807FC14
+gUnknown_0807FC14:
+	.4byte gUnknown_03000060
+	.4byte gUnknown_0300022C
+
+	.GLOBAL gUnknown_0807FC1C
+gUnknown_0807FC1C:
+	.4byte Mod
+
+	.GLOBAL gUnknown_0807FC20
+gUnknown_0807FC20:
+	.4byte sub_08007EA4
+
+	.GLOBAL gUnknown_0807FC24
+gUnknown_0807FC24:
+	.4byte sub_08008468
+
+	.GLOBAL gUnknown_0807FC28
+gUnknown_0807FC28:
+	.4byte sub_08007CF8
+
+	.GLOBAL gUnknown_0807FC2C
+gUnknown_0807FC2C:
+	.4byte sub_08007EFC
+
+	.GLOBAL gUnknown_0807FC30
+gUnknown_0807FC30:
+	.4byte Div
+	
+	.INCBIN "us_baserom.gba", 0x7fc34, 0x83A30-0x7fc34
+	
+	.GLOBAL gBuildingQuestFuncs_08083A30
+gBuildingQuestFuncs_08083A30:
+	.4byte sub_080193C0 @ Boo Cemetery (True-Blue Boo)
+	.4byte sub_0801A108 @ Thwomp House (Weeping Thwomp)
+	.4byte sub_0801A894 @ Dance Stage (Jungle Jive)
+	.4byte sub_0801B6D8 @ Mushroom Condo Roof (Hey, UFO!)
+	.4byte sub_0801CBCC @ Mushroom Stadium (A Speeding Bill)
+	.4byte sub_0801E298 @ Mushroom Pool (Swimmin Wimp)
+	.4byte sub_0801F3B8 @ Ice Stadium (Cool as Ice)
+	.4byte sub_08020594 @ Mushroom Field (Hammerama)
+	.4byte sub_08021D28 @ Klepto Ruins (Treasure of Mystery!)
+	.4byte sub_08022E74 @ Mushroom Condo (Basement) (Big Boss Bob-omb)
+	.4byte sub_080241C0 @ Bowser Hideout (Boss Bowser)
+	.4byte sub_08025C9C @ Mario Vaudeville (Comedy Bomb)
+	.4byte sub_08026BF8 @ Bowser Stadium (Goal Tenderizer)
+	.4byte sub_080281CC @ The Hammer (Before Game Mage Quest)
+
+	.GLOBAL  gBuildingQuestCheckFuncs_08083A68
+gBuildingQuestCheckFuncs_08083A68:
+	.4byte sub_0801956C @ Boo Cemetery (True-Blue Boo)
+	.4byte sub_0801A288 @ Thwomp House (Weeping Thwomp)
+	.4byte sub_0801AAC4 @ Dance Stage (Jungle Jive)
+	.4byte sub_0801B938 @ Mushroom Condo Roof (Hey, UFO!)
+	.4byte sub_0801CDD8 @ Mushroom Stadium (A Speeding Bill)
+	.4byte sub_0801E488 @ Mushroom Pool (Swimmin Wimp)
+	.4byte sub_0801F5DC @ Ice Stadium (Cool as Ice)
+	.4byte sub_08020814 @ Mushroom Field (Hammerama)
+	.4byte sub_08021F14 @ Klepto Ruins (Treasure of Mystery!)
+	.4byte sub_08023088 @ Mushroom Condo (Basement) (Big Boss Bob-omb)
+	.4byte sub_08024354 @ Bowser Hideout (Boss Bowser)
+	.4byte sub_08025EB4 @ Mario Vaudeville (Comedy Bomb)
+	.4byte sub_08026DD8 @ Bowser Stadium (Goal Tenderizer)
+	.4byte sub_080283CC @ The Hammer (Before Game Mage Quest)
+	
+	
+	.INCBIN "us_baserom.gba", 0x83aa0, 0x84B90-0x83aa0
+
+	.GLOBAL gUnknown_08084B90
+gUnknown_08084B90:
+	.4byte sub_080230C8
+	.4byte sub_08023160
+	.4byte sub_080231B0
+	.4byte sub_08023638
+	.4byte sub_080236B0
+	
+	.INCBIN "us_baserom.gba", 0x84BA4, 0x84C7C-0x84BA4
+
+	.GLOBAL gUnknown_08084C7C
+gUnknown_08084C7C:
+	.4byte sub_08023854
+	.4byte sub_08023914
+	.4byte sub_08023918
+	.4byte sub_08023AA4
+	.4byte sub_08023C2C
+	
+	.INCBIN "us_baserom.gba", 0x84C90, 0x84d40-0x84C90
+	
+	.GLOBAL gUnknown_08084D40
+gUnknown_08084D40:
+	.4byte sub_0802439C
+	.4byte sub_08024624 
+	.4byte sub_08024820
+	.4byte sub_08024B4C
+	.4byte sub_08024C40
+	
+	.INCBIN "us_baserom.gba", 0x84d54, 0x84FD8-0x84d54
+
+
+@ Mario Vaudeville Quest
+	.INCBIN "us_baserom.gba", 0x84FD8, 0x8520C-0x84FD8
+
+	.GLOBAL gUnknown_0808520C
+gUnknown_0808520C:
+	.4byte sub_08025EFC	
+	.4byte sub_08025F94	
+	.4byte sub_08026028	
+	.4byte sub_080261FC	
+	.4byte sub_08026298
+
+	.GLOBAL gUnknown_08085220
+gUnknown_08085220:
+	.4byte sub_08026398
+	.4byte sub_080263A4
+	.4byte sub_080263A8
+	.4byte sub_08026470
+
+	.GLOBAL gUnknown_08085230
+gUnknown_08085230:
+	.4byte sub_0802652C
+	.4byte sub_08026538
+	.4byte sub_0802653C
+	
+	.INCBIN "us_baserom.gba", 0x8523c, 0x852a4-0x8523c
+	
+	.GLOBAL gUnknown_080852A4
+gUnknown_080852A4:
+	.4byte sub_08026974
+	.4byte sub_080269C8
+	.4byte sub_08026AA0
+	.4byte sub_08026B24
+	
+	.INCBIN "us_baserom.gba", 0x852B4, 0x852C4-0x852B4
+	
+
+@ Bowser Soccer Quest
+	.INCBIN "us_baserom.gba", 0x852C4, 0x85400-0x852C4
+	
+	.GLOBAL gUnknown_08085400
+gUnknown_08085400:
+	.4byte sub_08026E18
+	.4byte sub_08026EA0
+	.4byte sub_08026F08
+	.4byte sub_080271CC
+	.4byte sub_08027298
+	
+	.INCBIN "us_baserom.gba", 0x85414, 0x85660-0x85414
+
+	.GLOBAL gUnknown_08085660
+gUnknown_08085660:
+	.4byte sub_08027394
+	.4byte sub_08027400
+	.4byte sub_08027404
+	.4byte sub_0802750C
+	.4byte sub_08027610
+	.4byte sub_08027B2C
+	.4byte sub_08027B30
+	.4byte sub_08027BA8
+	.4byte sub_08027C20
+	.4byte sub_08027C48
+	.4byte sub_08027DE4
+	.4byte sub_08027DE8
+
+
+@ Hammer Swing at The Hammer	
+	.INCBIN "us_baserom.gba", 0x85690, 0x8574c-0x85690
+	
+	.GLOBAL gUnknown_0808574C
+gUnknown_0808574C:
+	.4byte sub_0802846C
+	.4byte sub_08028500
+	.4byte sub_0802857C
+	.4byte sub_08028610
+	.4byte sub_080286A8
+
+	.GLOBAL gUnknown_08085760
+gUnknown_08085760:
+	.INCBIN "us_baserom.gba", 0x85760, 0x859c4-0x85760
+
+	.GLOBAL gUnknown_080859C4
+gUnknown_080859C4:
+	.4byte sub_08028824
+	.4byte sub_08028894
+	.4byte sub_08028898
+	.4byte sub_08028A34
+	.4byte sub_08028AD8
+
+	.GLOBAL gUnknown_080859D8
+gUnknown_080859D8:
+	.4byte sub_08028D18
+	.4byte sub_08028D6C
+	.4byte sub_08028D70
+	
+	.GLOBAL gUnknown_080859E4
+gUnknown_080859E4:
+	.4byte sub_08028F10
+	.4byte sub_08028F3C
+	.4byte sub_08028F6C
+	
+	.INCBIN "us_baserom.gba", 0x859f0, 0x85A10-0x859f0
+	
+	.GLOBAL gUnknown_08085A10
+gUnknown_08085A10:
+	.4byte sub_08028FA4 
+	.4byte sub_08029204 
+	.4byte sub_08029260 
+	
+	.GLOBAL gUnknown_08085A1C
+gUnknown_08085A1C:
+	.INCBIN "us_baserom.gba", 0x85A1C, 0x85A24-0x85A1C
+
+	.GLOBAL gUnknown_08085A24
+gUnknown_08085A24:
+	.4byte sub_080293F4
+	.4byte sub_080294CC
+	.4byte sub_08029524
+	
+	@unreferenced
+	.4byte 0x080CB2BC @ Palette - Mario winning/losing building game
+	.4byte 0x080CBAB4 @ Palette - Luigi winning/losing building game
+	.4byte 0x080CC36C @ Palette - Peach winning/losing building game
+	.4byte 0x080CCEE4 @ Palette - Yoshi winning/losing building game
+
+	.INCBIN "us_baserom.gba", 0x85A40, 0x85BF4-0x85A40
+
+	.GLOBAL gUnknown_08085BF4
+gUnknown_08085BF4:
+	.4byte sub_0802A0DC
+	.4byte sub_0802A13C
+	.4byte sub_0802A3D0
+
+	.GLOBAL gUnknown_08085C00
+gUnknown_08085C00:
+	.4byte sub_0802A634
+	.4byte sub_0802A638
+	.4byte sub_0802A754
+	
+	.INCBIN "us_baserom.gba", 0x85c0c, 0x861E0-0x85c0c
+
+	.GLOBAL gUnknown_080861E0
+gUnknown_080861E0:
+	.2byte 0x001D
+	.2byte 0x001C
+	.2byte 0x001B
+	.2byte 0x0000
+	.4byte sub_0802B750
+	.4byte sub_0802B7CC
+	.4byte sub_0802BC78
+	.4byte sub_0802BD64
+	.4byte sub_0802BD68
+	.4byte sub_0802BDFC
+	
+	.INCBIN "us_baserom.gba", 0x86200, 0x86BB8-0x86200
+	
+	.GLOBAL gUnknown_08086BB8
+gUnknown_08086BB8:
+	.4byte sub_0802CCCC
+	.4byte sub_0802CD64
+	.4byte sub_0802D10C
+	
+	.GLOBAL gUnknown_08086BC4
+gUnknown_08086BC4:
+	.4byte sub_0802D1E0
+	.4byte sub_0802D1E4
+	.4byte sub_0802D204
+	
+	.INCBIN "us_baserom.gba", 0x86BD0, 0x8718C-0x86BD0
+	
+	.GLOBAL gUnknown_0808718C
+gUnknown_0808718C:
+	.4byte sub_0802E318
+	.4byte sub_0802E34C
+	.4byte sub_0802E3C4
+	.4byte sub_0802E44C
+	.4byte sub_0802E590
+	.4byte sub_0802E594
+
+	.GLOBAL gUnknown_080871A4
+gUnknown_080871A4:
+	.4byte sub_0802E770
+	.4byte sub_0802E834
+	
+	.INCBIN "us_baserom.gba", 0x871ac, 0x87480-0x871ac
+	
+	.INCBIN "us_baserom.gba", 0x87480, 0x87D60-0x87480
+	
+	.GLOBAL gShroomCityStateTable_08087D60
+gShroomCityStateTable_08087D60:
 	.4byte sub_0803034C @ return from game
 	.4byte sub_0803042C @ save from menu -- fun little note: if you put this pointer to the koopa kid ones below, the game will reboot and send you to the health/safety screen when you find where a koopa kid wouldve been
 	.4byte sub_080308C0 @ begin turn 1
@@ -2980,628 +3306,3 @@ gShroomSityStateTable_08087D60:
 	.GLOBAL game_data_08087dc0
 game_data_08087dc0:
 	.INCBIN "us_baserom.gba", 0x87dc0, 0x8db10-0x87dc0
-
-	.GLOBAL gBuildingFunctions_0808DB10
-gBuildingFunctions_0808DB10:
-	@ Town Area
-	.4byte sub_0804277C @ vending machines
-	.4byte sub_08042AA8 @ kind goomba
-	.4byte sub_08042DCC @ shroomlock house
-	.4byte sub_080432C8 @ train station
-	.4byte sub_0804382C @ bob-omb avenue
-	.4byte TownGameRoomAInit_08043C58 @ town game room A
-	.4byte TownGameRoomBInit_08043F5C @ town game room B
-	.4byte sub_08044388 @ mushroom condos 1F
-	.4byte sub_08044864 @ mushroom condos 2F
-	.4byte sub_0804535C @ mushroom condos 3F
-	.4byte sub_08045D58 @ mushroom condos basement (blank option in the menu)
-	.4byte sub_0804599C @ mushroom condos rooftop
-	.4byte sub_08045E18 @ UNUSED - Early Pipe House -- final version is in the desert, this plays the town building theme
-	.4byte sub_080462A8 @ item shop
-	.4byte sub_08046720 @ chain chomp
-	.4byte sub_08047384 @ koopa bank
-	.4byte sub_08047BFC @ thwomp house
-	.4byte sub_080483F0 @ goombob manor
-	.4byte sub_08048850 @ bob-omba
-	.4byte sub_08049850 @ bowser mansion
-	.4byte sub_0804A590 @ bowser toy shop
-	.4byte sub_0804B1B4 @ bowser pad
-	@ Horror Area
-	.4byte sub_0804B870 @ mr i
-	.4byte sub_0804BCBC @ horror condo 1F
-	.4byte sub_0804C3B8 @ horror condo 2F
-	.4byte sub_0804C874 @ horror condo basement
-	.4byte sub_0804D8C0 @ boo cemetery
-	@ Desert Area
-	.4byte sub_0804DB08 @ pirana plant
-	.4byte sub_0804E008 @ mushroom stadium 
-	.4byte sub_0804E4CC @ mushroom field
-	.4byte sub_0804E690 @ the hammer
-	.4byte sub_0804E9E0 @ pokey
-	.4byte sub_0804ECA8 @ pyramid (gotten to via the hammer)
-	.4byte sub_0804F328 @ klepto ruins
-	.4byte sub_0804FD88 @ bowser stadium
-	@ Snow Area
-	.4byte IceGameRoomInit_0805027C @ ice game room
-	.4byte IceStadiumInit_080505E0 @ ice stadium
-	.4byte MtFrostbiteInit_0805119C @ mt. frostbite
-	@ Jungle Area
-	.4byte sub_08051944 @ ukiki house
-	.4byte sub_08051E1C @ dance stage
-	.4byte sub_080522B8 @ jungle game hut
-	.4byte sub_0805273C @ petal house
-	.4byte sub_08052B90 @ spear thicket
-	.4byte sub_080530B0 @ loch dorrie
-	.4byte sub_08053B74 @ bowser hideout
-	.4byte sub_08054444 @ final bowser showdown -- notibly, its in the desert area as part of the pipe house, thats more a cave or mountain than a house, as evident by the unused pipe house
-	.4byte sub_08055128 @ bowser lab
-	@ Seaside Area
-	.4byte sub_080559D4 @ bowser game hall
-	.4byte sub_08056550 @ sushi cliff
-	.4byte sub_08056734 @ sandy beach
-	.4byte sub_08056B8C @ lakitu house
-	.4byte sub_08057114 @ mushroom library
-	.4byte sub_080575AC @ mushroom pool
-	.4byte sub_080578BC @ mushroom beacon
-	.4byte sub_08057C8C @ mario vaundeville
-	.4byte sub_080580F8 @ duel tower 1F
-	.4byte sub_080584E0 @ duel tower 2F
-	.4byte sub_08058828 @ duel tower 3F
-
-	.GLOBAL gUnknown_0808DBF8 @ Town Game Room B related
-gUnknown_0808DBF8:
-	.4byte 0x00030001
-	.4byte 0x00000002
-
-	.GLOBAL game_data_0808dc00
-game_data_0808dc00:
-	.INCBIN "us_baserom.gba", 0x8dc00, 0x8DD54-0x8dc00
-
-	.GLOBAL gUnknown_0808DD54
-gUnknown_0808DD54:
-	.INCBIN "us_baserom.gba", 0x8DD54, 0x8DD7C-0x8DD54
-
-	.GLOBAL gUnknown_0808DD7C @ Town Game Room B background pointers
-gUnknown_0808DD7C:
-	.INCBIN "us_baserom.gba", 0x8DD7C, 0x8E204-0x8DD7C
-	
-	.GLOBAL gUnknown_0808E204 @ Ice Game Room background pointers
-gUnknown_0808E204:
-	.INCBIN "us_baserom.gba", 0x8E204, 0x8E22C-0x8E204	
-	
-	.GLOBAL gUnknown_0808E22C @ Ice Stadium background pointers
-gUnknown_0808E22C:
-	.INCBIN "us_baserom.gba", 0x8E22C, 0x8E254-0x8E22C	
-	
-	.GLOBAL gUnknown_0808E254
-gUnknown_0808E254:
-	.INCBIN "us_baserom.gba", 0x8E254, 0x8E62C-0x8E254
-	
-	.GLOBAL gUnknown_0808E62C
-gUnknown_0808E62C:
-	.INCBIN "us_baserom.gba", 0x8E62C, 0x8E6BC-0x8E62C
-	
-	.GLOBAL gUnknown_0808E6BC @ Character particles sprite pointers
-gUnknown_0808E6BC:
-	.INCBIN "us_baserom.gba", 0x8E6BC, 0x8E70C-0x8E6BC	
-
-	.GLOBAL gUnknown_0808E70C
-gUnknown_0808E70C:
-	.INCBIN "us_baserom.gba", 0x8E70C, 0x8E72C-0x8E70C
-	
-	.GLOBAL gUnknown_0808E72C
-gUnknown_0808E72C:
-	.INCBIN "us_baserom.gba", 0x8E72C, 0x8E7BC-0x8E72C
-	
-	.GLOBAL gUnknown_0808E7BC
-gUnknown_0808E7BC:
-	.INCBIN "us_baserom.gba", 0x8E7BC, 0x8E7CC-0x8E7BC
-	
-	.GLOBAL gUnknown_0808E7CC
-gUnknown_0808E7CC:
-	.INCBIN "us_baserom.gba", 0x8E7CC, 0x8E86C-0x8E7CC
-
-	.GLOBAL gUnknown_0808E86C @ Ice Game Room Penguin sprite pointers
-gUnknown_0808E86C:
-	.INCBIN "us_baserom.gba", 0x8E86C, 0x8E99C-0x8E86C
-	
-	.GLOBAL gUnknown_0808E99C @ Ice Stadium Snowman sprite pointers
-gUnknown_0808E99C:
-	.INCBIN "us_baserom.gba", 0x8E99C, 0x8E9AC-0x8E99C
-	
-	.GLOBAL gUnknown_0808E9AC
-gUnknown_0808E9AC:
-	.INCBIN "us_baserom.gba", 0x8E9AC, 0x8E9BC-0x8E9AC	
-	 
-	.GLOBAL gUnknown_0808E9BC @ Town Game Room B amp sprite pointers
-gUnknown_0808E9BC:
-	.INCBIN "us_baserom.gba", 0x8E9BC, 0x8EA6C-0x8E9BC
-	
-	.GLOBAL gUnknown_0808EA6C
-gUnknown_0808EA6C:
-	.INCBIN "us_baserom.gba", 0x8EA6C, 0x8F144-0x8EA6C
-
-
-
-	.GLOBAL gUnknown_0808F144
-gUnknown_0808F144:
-	.INCBIN "us_baserom.gba", 0x8F144, 0x8F154-0x8F144
-
-	.GLOBAL gUnknown_0808F154
-gUnknown_0808F154:
-	.INCBIN "us_baserom.gba", 0x8F154, 0x8F164-0x8F154
-
-	.GLOBAL gUnknown_0808F164
-gUnknown_0808F164:
-	.INCBIN "us_baserom.gba", 0x8F164, 0x8F174-0x8F164
-
-	.GLOBAL gUnknown_0808F174
-gUnknown_0808F174:
-	.INCBIN "us_baserom.gba", 0x8F174, 0x8F184-0x8F174
-
-	.GLOBAL gUnknown_0808F184
-gUnknown_0808F184:
-	.INCBIN "us_baserom.gba", 0x8F184, 0x8F194-0x8F184
-
-	.GLOBAL gUnknown_0808F194
-gUnknown_0808F194:
-	.INCBIN "us_baserom.gba", 0x8F194, 0x8F1A4-0x8F194
-
-	.GLOBAL gUnknown_0808F1A4
-gUnknown_0808F1A4:
-	.INCBIN "us_baserom.gba", 0x8F1A4, 0x8F1B4-0x8F1A4
-
-
-	.GLOBAL gUnknown_0808F1B4
-gUnknown_0808F1B4:
-	.4byte gUnknown_0808F144
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_0808F1BC
-gUnknown_0808F1BC:
-	.4byte gUnknown_0808F154
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_0808F1C4
-gUnknown_0808F1C4:
-	.4byte gUnknown_0808F164
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_0808F1CC
-gUnknown_0808F1CC:
-	.4byte gUnknown_0808F174
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_0808F1D4
-gUnknown_0808F1D4:
-	.4byte gUnknown_0808F184
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_0808F1DC
-gUnknown_0808F1DC:
-	.4byte gUnknown_0808F194
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_0808F1E4
-gUnknown_0808F1E4:
-	.4byte gUnknown_0808F1A4
-	.4byte 0x00000000
-
-
-	.GLOBAL gUnknown_0808F1EC
-gUnknown_0808F1EC:
-	.4byte sub_0805AD50
-	.4byte sub_0805ADAC
-	.4byte sub_0805B18C
-
-
-	.GLOBAL gUnknown_0808F1F8
-gUnknown_0808F1F8:
-	.INCBIN "us_baserom.gba", 0x8F1F8, 0x8F270-0x8F1F8
-
-	.GLOBAL gUnknown_0808F270
-gUnknown_0808F270:
-	.4byte sub_0805B514
-	.4byte sub_0805B518
-	.4byte sub_0805B55C
-	.4byte sub_0805B60C
-	
-	.GLOBAL gUnknown_0808F280
-gUnknown_0808F280:
-	.4byte sub_0805B7DC
-	.4byte sub_0805B7E0
-	.4byte sub_0805B878
-
-	.GLOBAL gUnknown_0808F28C
-gUnknown_0808F28C:
-	.INCBIN "us_baserom.gba", 0x8F28C, 0x8F29C-0x8F28C
-
-	.GLOBAL gUnknown_0808F29C
-gUnknown_0808F29C:
-	.INCBIN "us_baserom.gba", 0x8F29C, 0x8F2AC-0x8F29C
-
-	.GLOBAL gUnknown_0808F2AC
-gUnknown_0808F2AC:
-	.INCBIN "us_baserom.gba", 0x8F2AC, 0x8F2BC-0x8F2AC
-
-	.GLOBAL gUnknown_0808F2BC
-gUnknown_0808F2BC:
-	.INCBIN "us_baserom.gba", 0x8F2BC, 0x8F2CC-0x8F2BC
-
-	.GLOBAL gIntroCharCutoutStartPos_0808F2CC @intro cutout start position
-gIntroCharCutoutStartPos_0808F2CC:
-	.INCBIN "us_baserom.gba", 0x8F2CC, 0x8F2DC-0x8F2CC
-
-	.GLOBAL gIntroCharCutoutEndPos_0808F2DC @intro cutout end position
-gIntroCharCutoutEndPos_0808F2DC:
-	.INCBIN "us_baserom.gba", 0x8F2DC, 0x8F2EC-0x8F2DC
-
-	.GLOBAL gUnknown_0808F2EC
-gUnknown_0808F2EC:
-	.INCBIN "us_baserom.gba", 0x8F2EC, 0x107c48-0x8F2EC
-
-
-@ opening sprites	
-	.GLOBAL gUnknown_08107C48 @ palette
-gUnknown_08107C48:
-	.INCBIN "us_baserom.gba", 0x107c48, 0x107D8C-0x107c48
-	
-	.GLOBAL gUnknown_08107D8C @ tilemap
-gUnknown_08107D8C:
-	.INCBIN "us_baserom.gba", 0x107D8C, 0x108338-0x107D8C
-	
-	.GLOBAL gUnknown_08108338 @ tilemap
-gUnknown_08108338:
-	.INCBIN "us_baserom.gba", 0x108338, 0x1088E4-0x108338
-	
-	.GLOBAL gUnknown_081088E4 @ tilemap
-gUnknown_081088E4:
-	.INCBIN "us_baserom.gba", 0x1088E4, 0x108E90-0x1088E4
-	
-	.GLOBAL gUnknown_08108E90 @ graphics
-gUnknown_08108E90:
-	.INCBIN "us_baserom.gba", 0x108E90, 0x10E26C-0x108E90
-
-	
-@ tumble opening sprite
-	.GLOBAL gUnknown_0810E26C @ palette
-gUnknown_0810E26C:
-	.INCBIN "us_baserom.gba", 0x10E26C, 0x10E290-0x10E26C
-
-	.GLOBAL gUnknown_0810E290 @ oam?
-gUnknown_0810E290:
-	.INCBIN "us_baserom.gba", 0x10E290, 0x10E298-0x10E290
-
-	.GLOBAL gUnknown_0810E298 @ oam? (sprite pieces)
-gUnknown_0810E298:
-	.INCBIN "us_baserom.gba", 0x10E298, 0x10E2B4-0x10E298
-
-	.GLOBAL gUnknown_0810E2B4
-gUnknown_0810E2B4:
-	.4byte gUnknown_0810E298
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_0810E2BC
-gUnknown_0810E2BC:
-	.4byte gUnknown_0810E290
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_0810E2C4 @ sprite graphics
-gUnknown_0810E2C4:
-	.INCBIN "us_baserom.gba", 0x10E2C4, 0x1106D0-0x10E2C4
-
-
-@ toad opening sprite
-	.GLOBAL gUnknown_081106D0 @ palette
-gUnknown_081106D0:
-	.INCBIN "us_baserom.gba", 0x1106D0, 0x1106F4-0x1106D0
-
-	.GLOBAL gUnknown_081106F4 @ oam?
-gUnknown_081106F4:
-	.INCBIN "us_baserom.gba", 0x1106F4, 0x1106FC-0x1106F4
-
-	.GLOBAL gUnknown_081106FC @ oam? (sprite pieces)
-gUnknown_081106FC:
-	.INCBIN "us_baserom.gba", 0x1106FC, 0x110718-0x1106FC
-
-	.GLOBAL gUnknown_08110718
-gUnknown_08110718:
-	.4byte gUnknown_081106FC
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_08110720
-gUnknown_08110720:
-	.4byte gUnknown_081106F4
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_08110728 @ sprite graphics
-gUnknown_08110728:
-	.INCBIN "us_baserom.gba", 0x110728, 0x112B34-0x110728
-
-@ toadette opening sprite
-	.GLOBAL gUnknown_08112B34 @ palette
-gUnknown_08112B34:
-	.INCBIN "us_baserom.gba", 0x112B34, 0x112B58-0x112B34
-
-	.GLOBAL gUnknown_08112B58 @ oam?
-gUnknown_08112B58:
-	.INCBIN "us_baserom.gba", 0x112B58, 0x112B60-0x112B58
-
-	.GLOBAL gUnknown_08112B60 @ oam? (sprite pieces)
-gUnknown_08112B60:
-	.INCBIN "us_baserom.gba", 0x112B60, 0x112B7C-0x112B60
-
-	.GLOBAL gUnknown_08112B7C
-gUnknown_08112B7C:
-	.4byte gUnknown_08112B60
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_08112B84
-gUnknown_08112B84:
-	.4byte gUnknown_08112B58
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_08112B8C @ sprite graphics
-gUnknown_08112B8C:
-	.INCBIN "us_baserom.gba", 0x112B8C, 0x114F98-0x112B8C
-
-@ egadd opening sprite
-	.GLOBAL gUnknown_08114F98 @ palette
-gUnknown_08114F98:
-	.INCBIN "us_baserom.gba", 0x114F98, 0x114FBC-0x114F98
-
-	.GLOBAL gUnknown_08114FBC @ oam?
-gUnknown_08114FBC:
-	.INCBIN "us_baserom.gba", 0x114FBC, 0x114FC4-0x114FBC
-
-	.GLOBAL gUnknown_08114FC4 @ oam? (sprite pieces)
-gUnknown_08114FC4:
-	.INCBIN "us_baserom.gba", 0x114FC4, 0x114FE0-0x114FC4
-
-	.GLOBAL gUnknown_08114FE0
-gUnknown_08114FE0:
-	.4byte gUnknown_08114FC4
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_08114FE8
-gUnknown_08114FE8:
-	.4byte gUnknown_08114FBC
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_08114FF0 @ sprite graphics
-gUnknown_08114FF0:
-	.INCBIN "us_baserom.gba", 0x114FF0, 0x11768C-0x114FF0
-
-
-@ bowser pipe house related
-	.GLOBAL gUnknown_0811768C @ palette
-gUnknown_0811768C:
-	.INCBIN "us_baserom.gba", 0x11768C, 0x11DE50-0x11768C
-
-
-@ nintendo logo
-	.GLOBAL gNintendoLogoPal_0811DE50
-gNintendoLogoPal_0811DE50:
-	.INCBIN "assets/boot_logos/nintendo_logo_pal.bin"
-
-	.GLOBAL gNintendoLogoMap_0811DE98
-gNintendoLogoMap_0811DE98:
-	.INCBIN "assets/boot_logos/nintendo_logo_tile_map.lz"
-
-	.GLOBAL gNintendoLogoGFX_0811DFE8
-gNintendoLogoGFX_0811DFE8:
-	.INCBIN "assets/boot_logos/nintendo_logo_gfx.lz"
-	
-@ hudson logo
-	.GLOBAL gHudsonLogoPal_0811E42C
-gHudsonLogoPal_0811E42C:
-	.INCBIN "assets/boot_logos/hudson_logo_pal.bin"
-
-	.GLOBAL gHudsonLogoMap_0811E470
-gHudsonLogoMap_0811E470:
-	.INCBIN "assets/boot_logos/hudson_logo_tile_map.lz"
-
-	.GLOBAL gHudsonLogoGFX_0811E60C
-gHudsonLogoGFX_0811E60C:
-	.INCBIN "assets/boot_logos/hudson_logo_gfx.lz"
-	
-
-	.GLOBAL gUnknown_0811F790
-gUnknown_0811F790:
-	.INCBIN "us_baserom.gba", 0x11F790, 0x125644-0x11F790
-	
-@ gaddget shop small font
-	.GLOBAL gUnknown_08125644
-gUnknown_08125644:
-	.INCBIN "us_baserom.gba", 0x125644, 0x125A98-0x125644
-	
-	.GLOBAL gUnknown_08125A98
-gUnknown_08125A98:
-	.INCBIN "us_baserom.gba", 0x125A98, 0x125AB8-0x125A98
-	
-
-@ small font, used in character list
-	.GLOBAL gUnknown_08125AB8
-gUnknown_08125AB8:
-	.INCBIN "assets/font/small_font.bin"
-
-	.GLOBAL gUnknown_08126AB8
-gUnknown_08126AB8:
-	.INCBIN "assets/font/small_font_unused_pal.bin"
-
-
-@ standard font, used basically everywhere
-	.GLOBAL gUnknown_08126B78
-gUnknown_08126B78:
-	.INCBIN "assets/font/standard_font.bin"
-
-	.GLOBAL gUnknown_081284F8
-gUnknown_081284F8:
-	.INCBIN "assets/font/standard_font_unused_pal.bin"
-
-
-	.GLOBAL gUnknown_0812851C
-gUnknown_0812851C:
-	.INCBIN "us_baserom.gba", 0x12851C, 0x13A8AC-0x12851C
-
-
-	.GLOBAL gMinigameInstructionsBG0Pal_0813A8AC
-gMinigameInstructionsBG0Pal_0813A8AC:
-	.INCBIN "us_baserom.gba", 0x13A8AC, 0x13A8D0-0x13A8AC
-
-	.GLOBAL gMinigameInstructionsMap_0813A8D0
-gMinigameInstructionsMap_0813A8D0:
-	.INCBIN "us_baserom.gba", 0x13A8D0, 0x13A984-0x13A8D0
-
-	.GLOBAL gMinigameInstructionsGFX1_0813A984
-gMinigameInstructionsGFX1_0813A984:
-	.INCBIN "us_baserom.gba", 0x13A984, 0x13AF7C-0x13A984
-
-	.GLOBAL gMinigameInstructionsBG1Pal_0813AF7C
-gMinigameInstructionsBG1Pal_0813AF7C:
-	.INCBIN "us_baserom.gba", 0x13AF7C, 0x13AFA0-0x13AF7C
-
-	.GLOBAL gMinigameInstructionsGFX2_0813AFA0
-gMinigameInstructionsGFX2_0813AFA0:
-	.INCBIN "us_baserom.gba", 0x13AFA0, 0x14F234-0x13AFA0
-
-
-@ star sparkle dust sprite data
-	.GLOBAL gUnknown_0814F234 @ palette
-gUnknown_0814F234:
-	.INCBIN "us_baserom.gba", 0x14F234, 0x14F258-0x14F234
-
-	.GLOBAL gUnknown_0814F258
-gUnknown_0814F258:
-	.INCBIN "us_baserom.gba", 0x14F258, 0x14F26C-0x14F258
-
-	.GLOBAL gUnknown_0814F26C
-gUnknown_0814F26C:
-	.INCBIN "us_baserom.gba", 0x14F26C, 0x14F274-0x14F26C
-
-	.GLOBAL gUnknown_0814F274
-gUnknown_0814F274:
-	.INCBIN "us_baserom.gba", 0x14F274, 0x14F27C-0x14F274
-
-	.GLOBAL gUnknown_0814F27C
-gUnknown_0814F27C:
-	.INCBIN "us_baserom.gba", 0x14F27C, 0x14F284-0x14F27C
-
-	.GLOBAL gUnknown_0814F284
-gUnknown_0814F284:
-	.INCBIN "us_baserom.gba", 0x14F284, 0x14F28C-0x14F284
-
-	.GLOBAL gUnknown_0814F28C
-gUnknown_0814F28C:
-	.4byte gUnknown_0814F26C
-	.4byte gUnknown_0814F274
-	.4byte gUnknown_0814F27C
-	.4byte gUnknown_0814F284
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_0814F2A0
-gUnknown_0814F2A0:
-	.4byte gUnknown_0814F258
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_0814F2A8 @ graphics
-gUnknown_0814F2A8:
-	.INCBIN "us_baserom.gba", 0x14F2A8, 0x14F318-0x14F2A8
-
-
-@ star sprite data
-	.GLOBAL gUnknown_0814F318 @ palette
-gUnknown_0814F318:
-	.INCBIN "us_baserom.gba", 0x14F318, 0x14F33C-0x14F318
-
-	.GLOBAL gUnknown_0814F33C @ sprite animation related
-gUnknown_0814F33C:
-	.INCBIN "us_baserom.gba", 0x14F33C, 0x14F344-0x14F33C
-
-	.GLOBAL gUnknown_0814F344 @ unknown
-gUnknown_0814F344:
-	.INCBIN "us_baserom.gba", 0x14F344, 0x14F368-0x14F344
-
-	.GLOBAL gUnknown_0814F368 @ unknown
-gUnknown_0814F368:
-	.INCBIN "us_baserom.gba", 0x14F368, 0x14F374-0x14F368
-	
-	.GLOBAL gUnknown_0814F374
-gUnknown_0814F374:
-	.INCBIN "us_baserom.gba", 0x14F374, 0x14F388-0x14F374
-
-	.GLOBAL gUnknown_0814F388
-gUnknown_0814F388:
-	.INCBIN "us_baserom.gba", 0x14F388, 0x14F3A2-0x14F388
-
-	.GLOBAL gUnknown_0814F3A2
-gUnknown_0814F3A2:
-	.INCBIN "us_baserom.gba", 0x14F3A2, 0x14F3BC-0x14F3A2
-
-	.GLOBAL gUnknown_0814F3BC
-gUnknown_0814F3BC:
-	.INCBIN "us_baserom.gba", 0x14F3BC, 0x14F3CA-0x14F3BC
-
-	.GLOBAL gUnknown_0814F3CA
-gUnknown_0814F3CA:
-	.INCBIN "us_baserom.gba", 0x14F3CA, 0x14F3E4-0x14F3CA
-
-	.GLOBAL gUnknown_0814F3E4
-gUnknown_0814F3E4:
-	.INCBIN "us_baserom.gba", 0x14F3E4, 0x14F404-0x14F3E4
-
-	.GLOBAL gUnknown_0814F404
-gUnknown_0814F404:
-	.INCBIN "us_baserom.gba", 0x14F404, 0x14F41E-0x14F404
-
-	.GLOBAL gUnknown_0814F41E
-gUnknown_0814F41E:
-	.INCBIN "us_baserom.gba", 0x14F41E, 0x14F42C-0x14F41E
-
-	.GLOBAL gUnknown_0814F42C
-gUnknown_0814F42C:
-	.INCBIN "us_baserom.gba", 0x14F42C, 0x14F446-0x14F42C
-
-	.GLOBAL gUnknown_0814F446
-gUnknown_0814F446:
-	.INCBIN "us_baserom.gba", 0x14F446, 0x14F468-0x14F446
-
-	.GLOBAL gUnknown_0814F468
-gUnknown_0814F468:
-	.4byte gUnknown_0814F388
-	.4byte gUnknown_0814F3A2
-	.4byte gUnknown_0814F3BC
-	.4byte gUnknown_0814F3CA
-	.4byte gUnknown_0814F3E4
-	.4byte gUnknown_0814F404
-	.4byte gUnknown_0814F41E
-	.4byte gUnknown_0814F42C
-	.4byte gUnknown_0814F446
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_0814F490
-gUnknown_0814F490:
-	.4byte gUnknown_0814F33C
-	.4byte gUnknown_0814F344
-	.4byte gUnknown_0814F368
-	.4byte gUnknown_0814F374
-	.4byte 0x00000000
-
-	.GLOBAL gUnknown_0814F4A4 @ graphics
-gUnknown_0814F4A4:
-	.INCBIN "us_baserom.gba", 0x14F4A4, 0x14F70C-0x14F4A4
-
-
-@ health and safety
-	.GLOBAL gUnknown_0814F70C
-gUnknown_0814F70C:
-	.INCBIN "us_baserom.gba", 0x14F70C, 0x14F72C-0x14F70C
-
-	.GLOBAL gUnknown_0814F72C
-gUnknown_0814F72C:
-	.INCBIN "us_baserom.gba", 0x14F72C, 0x150404-0x14F72C
-
-
-	.GLOBAL gUnknown_08150404
-gUnknown_08150404:
-	.INCBIN "us_baserom.gba", 0x150404, 0x1AEE9C-0x150404

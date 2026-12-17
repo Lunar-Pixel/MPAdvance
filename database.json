@@ -1,5 +1,37 @@
 [
   {
+    "path": "title_screen/title_logo_pal.bin",
+    "count": "0xC4",
+    "addr": {
+      "us": "0x928e8"
+    },
+    "size": 1
+  },
+  {
+    "path": "title_screen/title_logo_tile_map.lz",
+    "count": "0x2C4",
+    "addr": {
+      "us": "0x929AC"
+    },
+    "size": 1
+  },
+  {
+    "path": "title_screen/title_logo_tile_gfx.lz",
+    "count": "0x1778",
+    "addr": {
+      "us": "0x92C70"
+    },
+    "size": 1
+  },
+  {
+    "path": "title_screen/title_options_gfx.lz",
+    "count": "0x95C",
+    "addr": {
+      "us": "0x94b6c"
+    },
+    "size": 1
+  },
+  {
     "path": "boot_logos/nintendo_logo_pal.bin",
     "count": "0x48",
     "addr": {
@@ -41,14 +73,38 @@
   },
   {
     "path": "boot_logos/hudson_logo_gfx.lz",
-    "count": "0x1184",
+    "count": "0x6B8",
     "addr": {
       "us": "0x11e60c"
     },
     "size": 1
   },
   {
-    "path": "font/small_font.bin",
+    "path": "font/gaddget_shop_small_font_pal.bin",
+    "count": "0x24",
+    "addr": {
+      "us": "0x125620"
+    },
+    "size": 1
+  },
+  {
+    "path": "font/gaddget_shop_small_font.lz",
+    "count": "0x454",
+    "addr": {
+      "us": "0x125644"
+    },
+    "size": 1
+  }, 
+  {
+    "path": "font/char_list_small_font_unused_pal.bin",
+    "count": "0x20",
+    "addr": {
+      "us": "0x125a98"
+    },
+    "size": 1
+  },
+  {
+    "path": "font/char_list_small_font.bin",
     "count": "0x1000",
     "addr": {
       "us": "0x125AB8"
@@ -56,7 +112,7 @@
     "size": 1
   },
   {
-    "path": "font/small_font_unused_pal.bin",
+    "path": "font/standard_font_unused_pal.bin",
     "count": "0xC0",
     "addr": {
       "us": "0x126AB8"
@@ -72,7 +128,7 @@
     "size": 1
   },
   {
-    "path": "font/standard_font_unused_pal.bin",
+    "path": "land_menus/sprite_pal.bin",
     "count": "0x24",
     "addr": {
       "us": "0x1284F8"

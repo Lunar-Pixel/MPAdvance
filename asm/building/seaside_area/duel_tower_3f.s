@@ -207,7 +207,7 @@ _08058824: .4byte 0x0027001B
 sub_08058828: @ 0x08058828
 	push {lr}
 	bl EventInit_080405B8
-	ldr r0, _0805888C @ =0x0808E574
+	ldr r0, _0805888C @ =gBuildingBGDuelTower3FData_0808E574
 	bl LoadBuildingBG_0804115C
 	ldr r0, _08058890 @ =0x0818B5C0
 	movs r1, #0
@@ -244,7 +244,7 @@ sub_08058828: @ 0x08058828
 	bl EventQuestBegin_080406D0
 	b _080588CC
 	.align 2, 0
-_0805888C: .4byte 0x0808E574
+_0805888C: .4byte gBuildingBGDuelTower3FData_0808E574
 _08058890: .4byte 0x0818B5C0
 _08058894: .4byte 0x0808E8AC
 _08058898: .4byte sub_080585F8
