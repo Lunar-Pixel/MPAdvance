@@ -3818,3 +3818,198 @@ _0803D7CC: .4byte gUnknown_03004400
 _0803D7D0: .4byte 0x080FE930
 _0803D7D4: .4byte sub_0803D738
 _0803D7D8: .4byte sub_0803D74C
+
+	thumb_func_start sub_0803D7DC
+sub_0803D7DC: @ 0x0803D7DC
+	push {lr}
+	sub sp, #4
+	movs r0, #0xf0
+	lsls r0, r0, #2
+	movs r1, #0x80
+	lsls r1, r1, #3
+	bl sub_08006BE8
+	bl sub_08003F9C
+	movs r0, #0x80
+	lsls r0, r0, #1
+	str r0, [sp]
+	movs r0, #3
+	movs r1, #0x1f
+	movs r2, #0xe
+	movs r3, #0
+	bl sub_08004028
+	bl sub_080057C0
+	movs r0, #1
+	bl sub_08005A88
+	add sp, #4
+	pop {r0}
+	bx r0
+	.align 2, 0
+
+	thumb_func_start sub_0803D814
+sub_0803D814: @ 0x0803D814
+	push {lr}
+	bl sub_080058A4
+	pop {r0}
+	bx r0
+	.align 2, 0
+
+	thumb_func_start sub_0803D820
+sub_0803D820: @ 0x0803D820
+	push {r4, r5, lr}
+	movs r0, #0
+	bl sub_080081A0
+	ldr r4, _0803D860 @ =0x030013C8
+	movs r0, #0xc
+	bl sub_08007CE8
+	adds r1, r0, #0
+	str r1, [r4]
+	movs r0, #0
+	movs r2, #0xc
+	bl sub_08007EFC
+	ldr r1, [r4]
+	ldr r0, _0803D864 @ =gUnknown_03004400
+	ldrb r0, [r0, #9]
+	strb r0, [r1, #8]
+	bl sub_0803D7DC
+	movs r0, #1
+	bl ProcSleep_08002B98
+	ldr r5, _0803D868 @ =0x08089FEC
+_0803D850:
+	ldr r0, _0803D860 @ =0x030013C8
+	ldr r1, [r0]
+	ldrh r0, [r1, #6]
+	cmp r0, #0
+	beq _0803D86C
+	subs r0, #1
+	strh r0, [r1, #6]
+	b _0803D878
+	.align 2, 0
+_0803D860: .4byte 0x030013C8
+_0803D864: .4byte gUnknown_03004400
+_0803D868: .4byte 0x08089FEC
+_0803D86C:
+	ldrb r0, [r1, #1]
+	lsls r0, r0, #2
+	adds r0, r0, r5
+	ldr r0, [r0]
+	bl _call_via_r0
+_0803D878:
+	ldr r4, _0803D88C @ =0x030013C8
+	ldr r0, [r4]
+	ldrb r0, [r0]
+	cmp r0, #0
+	bne _0803D890
+	movs r0, #1
+	bl ProcSleep_08002B98
+	b _0803D850
+	.align 2, 0
+_0803D88C: .4byte 0x030013C8
+_0803D890:
+	bl sub_0803D814
+	movs r0, #1
+	bl ProcSleep_08002B98
+	ldr r0, [r4]
+	ldrb r0, [r0, #8]
+	bl ChangeGameState_08008790
+	ldr r0, [r4]
+	bl sub_08007CF8
+	bl sub_08002B0C
+	pop {r4, r5}
+	pop {r0}
+	bx r0
+	.align 2, 0
+
+	thumb_func_start sub_0803D8B4
+sub_0803D8B4: @ 0x0803D8B4
+	push {r4, lr}
+	ldr r4, _0803D8CC @ =0x030013C8
+	ldr r1, [r4]
+	ldrb r0, [r1, #2]
+	cmp r0, #1
+	beq _0803D8F8
+	cmp r0, #1
+	bgt _0803D8D0
+	cmp r0, #0
+	beq _0803D8D6
+	b _0803D95C
+	.align 2, 0
+_0803D8CC: .4byte 0x030013C8
+_0803D8D0:
+	cmp r0, #2
+	beq _0803D958
+	b _0803D95C
+_0803D8D6:
+	bl sub_08008174
+	ldr r1, _0803D8F4 @ =gUnknown_030024E0
+	ldrh r2, [r1]
+	movs r3, #0x80
+	lsls r3, r3, #1
+	adds r0, r3, #0
+	orrs r0, r2
+	strh r0, [r1]
+	adds r1, #0x4f
+	movs r2, #1
+	strb r2, [r1]
+	ldr r0, [r4]
+	strb r2, [r0, #2]
+	b _0803D95C
+	.align 2, 0
+_0803D8F4: .4byte gUnknown_030024E0
+_0803D8F8:
+	ldr r0, _0803D91C @ =0x004D0007
+	bl sub_0800648C
+	bl sub_080064F8
+	lsls r0, r0, #0x18
+	asrs r1, r0, #0x18
+	cmp r1, #0
+	beq _0803D944
+	cmp r1, #0
+	bgt _0803D924
+	movs r0, #1
+	rsbs r0, r0, #0
+	cmp r1, r0
+	beq _0803D8F8
+	ldr r2, _0803D920 @ =0x030013C8
+	b _0803D94C
+	.align 2, 0
+_0803D91C: .4byte 0x004D0007
+_0803D920: .4byte 0x030013C8
+_0803D924:
+	cmp r1, #1
+	beq _0803D938
+	ldr r2, _0803D934 @ =0x030013C8
+	cmp r1, #2
+	bne _0803D94C
+	ldr r1, [r2]
+	movs r0, #0x24
+	b _0803D94A
+	.align 2, 0
+_0803D934: .4byte 0x030013C8
+_0803D938:
+	ldr r2, _0803D940 @ =0x030013C8
+	ldr r1, [r2]
+	movs r0, #2
+	b _0803D94A
+	.align 2, 0
+_0803D940: .4byte 0x030013C8
+_0803D944:
+	ldr r2, _0803D954 @ =0x030013C8
+	ldr r1, [r2]
+	movs r0, #3
+_0803D94A:
+	strb r0, [r1, #8]
+_0803D94C:
+	ldr r1, [r2]
+	movs r0, #2
+	strb r0, [r1, #2]
+	b _0803D95C
+	.align 2, 0
+_0803D954: .4byte 0x030013C8
+_0803D958:
+	movs r0, #1
+	strb r0, [r1]
+_0803D95C:
+	pop {r4}
+	pop {r0}
+	bx r0
+	.align 2, 0

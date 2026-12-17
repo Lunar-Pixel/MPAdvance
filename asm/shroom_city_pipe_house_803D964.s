@@ -5,201 +5,6 @@
 	.ARM
 	.syntax unified
 
-	thumb_func_start sub_0803D7DC
-sub_0803D7DC: @ 0x0803D7DC
-	push {lr}
-	sub sp, #4
-	movs r0, #0xf0
-	lsls r0, r0, #2
-	movs r1, #0x80
-	lsls r1, r1, #3
-	bl sub_08006BE8
-	bl sub_08003F9C
-	movs r0, #0x80
-	lsls r0, r0, #1
-	str r0, [sp]
-	movs r0, #3
-	movs r1, #0x1f
-	movs r2, #0xe
-	movs r3, #0
-	bl sub_08004028
-	bl sub_080057C0
-	movs r0, #1
-	bl sub_08005A88
-	add sp, #4
-	pop {r0}
-	bx r0
-	.align 2, 0
-
-	thumb_func_start sub_0803D814
-sub_0803D814: @ 0x0803D814
-	push {lr}
-	bl sub_080058A4
-	pop {r0}
-	bx r0
-	.align 2, 0
-
-	thumb_func_start sub_0803D820
-sub_0803D820: @ 0x0803D820
-	push {r4, r5, lr}
-	movs r0, #0
-	bl sub_080081A0
-	ldr r4, _0803D860 @ =0x030013C8
-	movs r0, #0xc
-	bl sub_08007CE8
-	adds r1, r0, #0
-	str r1, [r4]
-	movs r0, #0
-	movs r2, #0xc
-	bl sub_08007EFC
-	ldr r1, [r4]
-	ldr r0, _0803D864 @ =gUnknown_03004400
-	ldrb r0, [r0, #9]
-	strb r0, [r1, #8]
-	bl sub_0803D7DC
-	movs r0, #1
-	bl ProcSleep_08002B98
-	ldr r5, _0803D868 @ =0x08089FEC
-_0803D850:
-	ldr r0, _0803D860 @ =0x030013C8
-	ldr r1, [r0]
-	ldrh r0, [r1, #6]
-	cmp r0, #0
-	beq _0803D86C
-	subs r0, #1
-	strh r0, [r1, #6]
-	b _0803D878
-	.align 2, 0
-_0803D860: .4byte 0x030013C8
-_0803D864: .4byte gUnknown_03004400
-_0803D868: .4byte 0x08089FEC
-_0803D86C:
-	ldrb r0, [r1, #1]
-	lsls r0, r0, #2
-	adds r0, r0, r5
-	ldr r0, [r0]
-	bl _call_via_r0
-_0803D878:
-	ldr r4, _0803D88C @ =0x030013C8
-	ldr r0, [r4]
-	ldrb r0, [r0]
-	cmp r0, #0
-	bne _0803D890
-	movs r0, #1
-	bl ProcSleep_08002B98
-	b _0803D850
-	.align 2, 0
-_0803D88C: .4byte 0x030013C8
-_0803D890:
-	bl sub_0803D814
-	movs r0, #1
-	bl ProcSleep_08002B98
-	ldr r0, [r4]
-	ldrb r0, [r0, #8]
-	bl ChangeGameState_08008790
-	ldr r0, [r4]
-	bl sub_08007CF8
-	bl sub_08002B0C
-	pop {r4, r5}
-	pop {r0}
-	bx r0
-	.align 2, 0
-
-	thumb_func_start sub_0803D8B4
-sub_0803D8B4: @ 0x0803D8B4
-	push {r4, lr}
-	ldr r4, _0803D8CC @ =0x030013C8
-	ldr r1, [r4]
-	ldrb r0, [r1, #2]
-	cmp r0, #1
-	beq _0803D8F8
-	cmp r0, #1
-	bgt _0803D8D0
-	cmp r0, #0
-	beq _0803D8D6
-	b _0803D95C
-	.align 2, 0
-_0803D8CC: .4byte 0x030013C8
-_0803D8D0:
-	cmp r0, #2
-	beq _0803D958
-	b _0803D95C
-_0803D8D6:
-	bl sub_08008174
-	ldr r1, _0803D8F4 @ =gUnknown_030024E0
-	ldrh r2, [r1]
-	movs r3, #0x80
-	lsls r3, r3, #1
-	adds r0, r3, #0
-	orrs r0, r2
-	strh r0, [r1]
-	adds r1, #0x4f
-	movs r2, #1
-	strb r2, [r1]
-	ldr r0, [r4]
-	strb r2, [r0, #2]
-	b _0803D95C
-	.align 2, 0
-_0803D8F4: .4byte gUnknown_030024E0
-_0803D8F8:
-	ldr r0, _0803D91C @ =0x004D0007
-	bl sub_0800648C
-	bl sub_080064F8
-	lsls r0, r0, #0x18
-	asrs r1, r0, #0x18
-	cmp r1, #0
-	beq _0803D944
-	cmp r1, #0
-	bgt _0803D924
-	movs r0, #1
-	rsbs r0, r0, #0
-	cmp r1, r0
-	beq _0803D8F8
-	ldr r2, _0803D920 @ =0x030013C8
-	b _0803D94C
-	.align 2, 0
-_0803D91C: .4byte 0x004D0007
-_0803D920: .4byte 0x030013C8
-_0803D924:
-	cmp r1, #1
-	beq _0803D938
-	ldr r2, _0803D934 @ =0x030013C8
-	cmp r1, #2
-	bne _0803D94C
-	ldr r1, [r2]
-	movs r0, #0x24
-	b _0803D94A
-	.align 2, 0
-_0803D934: .4byte 0x030013C8
-_0803D938:
-	ldr r2, _0803D940 @ =0x030013C8
-	ldr r1, [r2]
-	movs r0, #2
-	b _0803D94A
-	.align 2, 0
-_0803D940: .4byte 0x030013C8
-_0803D944:
-	ldr r2, _0803D954 @ =0x030013C8
-	ldr r1, [r2]
-	movs r0, #3
-_0803D94A:
-	strb r0, [r1, #8]
-_0803D94C:
-	ldr r1, [r2]
-	movs r0, #2
-	strb r0, [r1, #2]
-	b _0803D95C
-	.align 2, 0
-_0803D954: .4byte 0x030013C8
-_0803D958:
-	movs r0, #1
-	strb r0, [r1]
-_0803D95C:
-	pop {r4}
-	pop {r0}
-	bx r0
-	.align 2, 0
-
 	thumb_func_start sub_0803D964
 sub_0803D964: @ 0x0803D964
 	push {r4, r5, r6, lr}
@@ -4954,3 +4759,705 @@ _0803FFFC:
 	bx r0
 	.align 2, 0
 _08040004: .4byte 0x030013CC
+
+	thumb_func_start sub_08040008
+sub_08040008: @ 0x08040008
+	push {r4, lr}
+	bl sub_08007BD4
+	adds r4, r0, #0
+	ldr r0, [r4, #8]
+	ldr r1, _08040040 @ =0x030013CC
+	ldr r3, [r1]
+	adds r2, r3, #0
+	adds r2, #0xb0
+	ldrh r1, [r4, #2]
+	ldrh r2, [r2]
+	subs r1, r1, r2
+	lsls r1, r1, #0x10
+	asrs r1, r1, #0x10
+	adds r3, #0xb2
+	ldrh r2, [r4, #4]
+	ldrh r3, [r3]
+	subs r2, r2, r3
+	lsls r2, r2, #0x10
+	asrs r2, r2, #0x10
+	bl sub_08009A70
+	ldrb r0, [r4]
+	cmp r0, #0
+	beq _08040044
+	cmp r0, #1
+	beq _08040062
+	b _08040076
+	.align 2, 0
+_08040040: .4byte 0x030013CC
+_08040044:
+	ldr r0, [r4, #8]
+	movs r1, #1
+	bl sub_08009A34
+	ldr r0, [r4, #8]
+	movs r1, #0
+	bl sub_08009AFC
+	ldr r0, [r4, #8]
+	movs r1, #0
+	bl sub_08009B40
+	movs r0, #1
+	strb r0, [r4]
+	b _08040076
+_08040062:
+	ldr r1, [r4, #8]
+	ldrb r0, [r1, #1]
+	lsrs r0, r0, #7
+	cmp r0, #0
+	beq _08040076
+	adds r0, r1, #0
+	bl sub_08009A00
+	bl sub_08007A64
+_08040076:
+	pop {r4}
+	pop {r0}
+	bx r0
+
+	thumb_func_start sub_0804007C
+sub_0804007C: @ 0x0804007C
+	push {r4, r5, r6, r7, lr}
+	mov r7, sl
+	mov r6, sb
+	mov r5, r8
+	push {r5, r6, r7}
+	adds r4, r0, #0
+	adds r5, r1, #0
+	adds r6, r2, #0
+	mov sl, r3
+	lsls r4, r4, #0x10
+	lsrs r4, r4, #0x10
+	lsls r5, r5, #0x10
+	lsrs r5, r5, #0x10
+	lsls r6, r6, #0x18
+	lsrs r6, r6, #0x18
+	mov r0, sl
+	lsls r0, r0, #0x18
+	lsrs r0, r0, #0x18
+	mov sl, r0
+	ldr r0, _08040148 @ =sub_08040008
+	movs r1, #0x42
+	movs r2, #0
+	bl sub_08007968
+	mov r8, r0
+	mov r1, r8
+	lsls r1, r1, #0x10
+	asrs r1, r1, #0x10
+	mov r8, r1
+	mov r0, r8
+	bl sub_08007BBC
+	mov sb, r0
+	movs r0, #0
+	mov r1, sb
+	strb r0, [r1]
+	strh r4, [r1, #2]
+	strh r5, [r1, #4]
+	movs r0, #1
+	adds r1, r6, #0
+	bl sub_080099E0
+	adds r6, r0, #0
+	movs r1, #0
+	bl sub_08009A34
+	ldr r7, _0804014C @ =0x030013CC
+	ldr r1, [r7]
+	adds r0, r1, #0
+	adds r0, #0xb0
+	ldrh r0, [r0]
+	lsls r4, r4, #0x10
+	asrs r4, r4, #0x10
+	subs r4, r4, r0
+	lsls r4, r4, #0x10
+	asrs r4, r4, #0x10
+	adds r1, #0xb2
+	ldrh r0, [r1]
+	lsls r5, r5, #0x10
+	asrs r5, r5, #0x10
+	subs r5, r5, r0
+	lsls r5, r5, #0x10
+	asrs r5, r5, #0x10
+	adds r0, r6, #0
+	adds r1, r4, #0
+	adds r2, r5, #0
+	bl sub_08009A70
+	ldr r0, [r7]
+	adds r0, #0xa4
+	ldr r1, [r0]
+	adds r0, r6, #0
+	bl sub_08009A78
+	adds r0, r6, #0
+	movs r1, #7
+	bl sub_08009AB4
+	ldr r1, _08040150 @ =0x0811CE60
+	ldr r2, _08040154 @ =0x0811CDD4
+	adds r0, r6, #0
+	movs r3, #0
+	bl sub_08009ACC
+	adds r0, r6, #0
+	movs r1, #0
+	bl sub_08009B40
+	mov r0, sb
+	str r6, [r0, #8]
+	mov r0, r8
+	mov r1, sl
+	bl sub_08007AD8
+	pop {r3, r4, r5}
+	mov r8, r3
+	mov sb, r4
+	mov sl, r5
+	pop {r4, r5, r6, r7}
+	pop {r0}
+	bx r0
+	.align 2, 0
+_08040148: .4byte sub_08040008
+_0804014C: .4byte 0x030013CC
+_08040150: .4byte 0x0811CE60
+_08040154: .4byte 0x0811CDD4
+
+	thumb_func_start sub_08040158
+sub_08040158: @ 0x08040158
+	push {r4, r5, lr}
+	adds r4, r0, #0
+	lsls r4, r4, #0x18
+	lsrs r4, r4, #0x18
+	ldr r5, _0804018C @ =0x030013CC
+	ldr r0, [r5]
+	movs r1, #0x24
+	ldrsh r0, [r0, r1]
+	bl sub_08007BBC
+	movs r1, #0
+	strb r1, [r0]
+	strh r1, [r0, #2]
+	ldr r0, [r5]
+	movs r1, #0x24
+	ldrsh r0, [r0, r1]
+	ldr r1, _08040190 @ =0x0808A22C
+	lsls r4, r4, #2
+	adds r4, r4, r1
+	ldr r1, [r4]
+	bl sub_08007B84
+	pop {r4, r5}
+	pop {r0}
+	bx r0
+	.align 2, 0
+_0804018C: .4byte 0x030013CC
+_08040190: .4byte 0x0808A22C
+
+	thumb_func_start sub_08040194
+sub_08040194: @ 0x08040194
+	push {lr}
+	movs r0, #0
+	bl sub_08040158
+	pop {r0}
+	bx r0
+
+	thumb_func_start sub_080401A0
+sub_080401A0: @ 0x080401A0
+	push {r4, r5, lr}
+	movs r4, #0
+	ldr r5, _080401C4 @ =0x030013CC
+_080401A6:
+	ldr r0, [r5]
+	lsls r1, r4, #2
+	adds r0, #0x8c
+	adds r0, r0, r1
+	ldr r0, [r0]
+	movs r1, #1
+	bl sub_08009A34
+	adds r4, #1
+	cmp r4, #2
+	ble _080401A6
+	pop {r4, r5}
+	pop {r0}
+	bx r0
+	.align 2, 0
+_080401C4: .4byte 0x030013CC
+
+	thumb_func_start sub_080401C8
+sub_080401C8: @ 0x080401C8
+	push {r4, r5, lr}
+	movs r4, #0
+	ldr r5, _080401EC @ =0x030013CC
+_080401CE:
+	ldr r0, [r5]
+	lsls r1, r4, #2
+	adds r0, #0x8c
+	adds r0, r0, r1
+	ldr r0, [r0]
+	movs r1, #0
+	bl sub_08009A34
+	adds r4, #1
+	cmp r4, #2
+	ble _080401CE
+	pop {r4, r5}
+	pop {r0}
+	bx r0
+	.align 2, 0
+_080401EC: .4byte 0x030013CC
+
+	thumb_func_start sub_080401F0
+sub_080401F0: @ 0x080401F0
+	push {r4, r5, lr}
+	movs r4, #0
+	ldr r5, _08040210 @ =0x030013CC
+_080401F6:
+	ldr r0, [r5]
+	lsls r1, r4, #2
+	adds r0, #0x8c
+	adds r0, r0, r1
+	ldr r0, [r0]
+	bl sub_08009A00
+	adds r4, #1
+	cmp r4, #2
+	ble _080401F6
+	pop {r4, r5}
+	pop {r0}
+	bx r0
+	.align 2, 0
+_08040210: .4byte 0x030013CC
+
+	thumb_func_start sub_08040214
+sub_08040214: @ 0x08040214
+	push {r4, r5, r6, r7, lr}
+	mov r7, r8
+	push {r7}
+	movs r7, #0
+	ldr r0, _080402B8 @ =0x030013CC
+	mov r8, r0
+_08040220:
+	movs r0, #1
+	movs r1, #0
+	bl sub_080099E0
+	adds r4, r0, #0
+	movs r1, #0
+	bl sub_08009A34
+	ldr r0, _080402BC @ =0x0808A214
+	lsls r5, r7, #1
+	adds r0, r5, r0
+	movs r2, #0
+	ldrsh r1, [r0, r2]
+	adds r0, r4, #0
+	movs r2, #0x8c
+	bl sub_08009A70
+	ldr r0, _080402C0 @ =0x0808A220
+	lsls r6, r7, #2
+	adds r0, r6, r0
+	ldr r1, [r0]
+	adds r0, r4, #0
+	bl sub_08009A78
+	mov r1, r8
+	ldr r0, [r1]
+	ldr r1, [r0, #0x40]
+	adds r0, r4, #0
+	movs r2, #0
+	bl sub_08009BBC
+	adds r0, r4, #0
+	movs r1, #2
+	bl sub_08009AB4
+	ldr r1, _080402C4 @ =0x080FE2F8
+	ldr r0, _080402C8 @ =gUnknown_03004400
+	ldrb r2, [r0, #0x14]
+	lsls r2, r2, #2
+	adds r1, r2, r1
+	ldr r1, [r1]
+	ldr r0, _080402CC @ =0x080FE2EC
+	adds r2, r2, r0
+	ldr r2, [r2]
+	ldr r0, _080402D0 @ =0x0808A21A
+	adds r5, r5, r0
+	ldrb r3, [r5]
+	adds r0, r4, #0
+	bl sub_08009ACC
+	adds r0, r4, #0
+	movs r1, #0
+	bl sub_08009B40
+	mov r2, r8
+	ldr r0, [r2]
+	adds r0, #0x8c
+	adds r0, r0, r6
+	str r4, [r0]
+	adds r7, #1
+	cmp r7, #2
+	ble _08040220
+	ldr r0, _080402B8 @ =0x030013CC
+	ldr r0, [r0]
+	movs r1, #0x24
+	ldrsh r0, [r0, r1]
+	ldr r1, _080402D4 @ =sub_080401F0
+	bl sub_08007BA0
+	bl sub_08040194
+	pop {r3}
+	mov r8, r3
+	pop {r4, r5, r6, r7}
+	pop {r0}
+	bx r0
+	.align 2, 0
+_080402B8: .4byte 0x030013CC
+_080402BC: .4byte 0x0808A214
+_080402C0: .4byte 0x0808A220
+_080402C4: .4byte 0x080FE2F8
+_080402C8: .4byte gUnknown_03004400
+_080402CC: .4byte 0x080FE2EC
+_080402D0: .4byte 0x0808A21A
+_080402D4: .4byte sub_080401F0
+
+	thumb_func_start sub_080402D8
+sub_080402D8: @ 0x080402D8
+	bx lr
+	.align 2, 0
+
+	thumb_func_start sub_080402DC
+sub_080402DC: @ 0x080402DC
+	push {r4, r5, lr}
+	adds r4, r0, #0
+	lsls r4, r4, #0x18
+	lsrs r4, r4, #0x18
+	ldr r5, _08040310 @ =0x030013CC
+	ldr r0, [r5]
+	movs r1, #0x28
+	ldrsh r0, [r0, r1]
+	bl sub_08007BBC
+	movs r1, #0
+	strb r1, [r0]
+	strh r1, [r0, #2]
+	ldr r0, [r5]
+	movs r1, #0x28
+	ldrsh r0, [r0, r1]
+	ldr r1, _08040314 @ =0x0808A230
+	lsls r4, r4, #2
+	adds r4, r4, r1
+	ldr r1, [r4]
+	bl sub_08007B84
+	pop {r4, r5}
+	pop {r0}
+	bx r0
+	.align 2, 0
+_08040310: .4byte 0x030013CC
+_08040314: .4byte 0x0808A230
+
+	thumb_func_start sub_08040318
+sub_08040318: @ 0x08040318
+	push {lr}
+	ldr r0, _08040334 @ =0x030013CC
+	ldr r1, [r0]
+	adds r1, #0x45
+	ldrb r2, [r1]
+	movs r0, #0x7f
+	ands r0, r2
+	strb r0, [r1]
+	movs r0, #0
+	bl sub_080402DC
+	pop {r0}
+	bx r0
+	.align 2, 0
+_08040334: .4byte 0x030013CC
+
+	thumb_func_start sub_08040338
+sub_08040338: @ 0x08040338
+	push {r4, r5, r6, lr}
+	mov r6, r8
+	push {r6}
+	adds r4, r0, #0
+	adds r5, r1, #0
+	lsls r4, r4, #0x18
+	lsrs r4, r4, #0x18
+	lsls r5, r5, #0x18
+	lsrs r5, r5, #0x18
+	ldr r0, _08040384 @ =0x030013CC
+	mov r8, r0
+	ldr r0, [r0]
+	movs r1, #0x28
+	ldrsh r0, [r0, r1]
+	bl sub_08007BBC
+	adds r6, r0, #0
+	movs r0, #0xca
+	bl m4aSongNumStart
+	strb r4, [r6, #4]
+	strb r5, [r6, #5]
+	mov r0, r8
+	ldr r1, [r0]
+	adds r1, #0x45
+	ldrb r0, [r1]
+	movs r2, #0x80
+	orrs r0, r2
+	strb r0, [r1]
+	movs r0, #1
+	bl sub_080402DC
+	pop {r3}
+	mov r8, r3
+	pop {r4, r5, r6}
+	pop {r0}
+	bx r0
+	.align 2, 0
+_08040384: .4byte 0x030013CC
+
+	thumb_func_start sub_08040388
+sub_08040388: @ 0x08040388
+	push {lr}
+	ldr r0, _0804039C @ =0x030013CC
+	ldr r0, [r0]
+	adds r0, #0x9c
+	ldr r0, [r0]
+	movs r1, #1
+	bl sub_08009A34
+	pop {r0}
+	bx r0
+	.align 2, 0
+_0804039C: .4byte 0x030013CC
+
+	thumb_func_start sub_080403A0
+sub_080403A0: @ 0x080403A0
+	push {lr}
+	ldr r0, _080403B4 @ =0x030013CC
+	ldr r0, [r0]
+	adds r0, #0x9c
+	ldr r0, [r0]
+	movs r1, #0
+	bl sub_08009A34
+	pop {r0}
+	bx r0
+	.align 2, 0
+_080403B4: .4byte 0x030013CC
+
+	thumb_func_start sub_080403B8
+sub_080403B8: @ 0x080403B8
+	push {lr}
+	ldr r0, _080403CC @ =0x030013CC
+	ldr r0, [r0]
+	adds r0, #0x9c
+	ldr r0, [r0]
+	bl sub_08009A00
+	pop {r0}
+	bx r0
+	.align 2, 0
+_080403CC: .4byte 0x030013CC
+
+	thumb_func_start sub_080403D0
+sub_080403D0: @ 0x080403D0
+	push {r4, r5, r6, r7, lr}
+	mov r7, sb
+	mov r6, r8
+	push {r6, r7}
+	ldr r4, _08040404 @ =0x030013CC
+	ldr r0, [r4]
+	adds r1, r0, #0
+	adds r1, #0xb7
+	ldrb r1, [r1]
+	adds r0, #0xb5
+	strb r1, [r0]
+	ldr r5, _08040408 @ =0x02034BF0
+	ldr r1, _0804040C @ =0x00000237
+	adds r0, r5, r1
+	ldrb r0, [r0]
+	cmp r0, #0
+	beq _08040410
+	ldr r0, [r4]
+	adds r0, #0xb5
+	movs r1, #8
+	strb r1, [r0]
+	ldr r0, [r4]
+	adds r0, #0xb6
+	movs r1, #1
+	strb r1, [r0]
+	b _080404AE
+	.align 2, 0
+_08040404: .4byte 0x030013CC
+_08040408: .4byte 0x02034BF0
+_0804040C: .4byte 0x00000237
+_08040410:
+	bl sub_0800692C
+	lsls r0, r0, #0x18
+	asrs r0, r0, #0x18
+	cmp r0, #0xa
+	bne _08040426
+	ldr r0, [r4]
+	adds r0, #0xb5
+	movs r1, #2
+	strb r1, [r0]
+	b _080404AE
+_08040426:
+	movs r2, #0x89
+	lsls r2, r2, #2
+	adds r0, r5, r2
+	ldr r2, _08040490 @ =0x08089FF0
+	ldr r1, [r4]
+	adds r1, #0xb5
+	ldrb r1, [r1]
+	lsls r1, r1, #4
+	adds r1, r1, r2
+	ldrb r1, [r1, #5]
+	bl TestBit_0800B87C
+	lsls r0, r0, #0x18
+	cmp r0, #0
+	beq _080404AE
+	movs r3, #0
+	movs r0, #0x8d
+	lsls r0, r0, #2
+	adds r0, r0, r5
+	mov sb, r0
+	ldr r1, _08040494 @ =0x08087BB2
+	mov r8, r1
+_08040452:
+	mov r2, sb
+	ldrb r0, [r2]
+	lsls r1, r3, #2
+	add r1, r8
+	ldrh r2, [r1]
+	asrs r0, r2
+	movs r1, #1
+	ands r0, r1
+	adds r7, r3, #1
+	cmp r0, #0
+	beq _080404A8
+	movs r5, #0
+	adds r6, r2, #0
+	ldr r0, _08040490 @ =0x08089FF0
+	adds r4, r0, #4
+_08040470:
+	ldrb r0, [r4]
+	cmp r0, r6
+	bne _080404A0
+	ldrb r1, [r4, #1]
+	ldr r0, _08040498 @ =0x02034E14
+	bl TestBit_0800B87C
+	lsls r0, r0, #0x18
+	cmp r0, #0
+	bne _080404A0
+	ldr r0, _0804049C @ =0x030013CC
+	ldr r0, [r0]
+	adds r0, #0xb5
+	strb r5, [r0]
+	b _080404A8
+	.align 2, 0
+_08040490: .4byte 0x08089FF0
+_08040494: .4byte 0x08087BB2
+_08040498: .4byte 0x02034E14
+_0804049C: .4byte 0x030013CC
+_080404A0:
+	adds r4, #0x10
+	adds r5, #1
+	cmp r5, #7
+	ble _08040470
+_080404A8:
+	adds r3, r7, #0
+	cmp r3, #7
+	ble _08040452
+_080404AE:
+	movs r0, #1
+	movs r1, #0x20
+	bl sub_080099E0
+	adds r4, r0, #0
+	movs r1, #0
+	bl sub_08009A34
+	ldr r1, _08040524 @ =0x08089FF0
+	ldr r5, _08040528 @ =0x030013CC
+	ldr r0, [r5]
+	adds r0, #0xb5
+	ldrb r0, [r0]
+	lsls r0, r0, #4
+	adds r0, r0, r1
+	ldrb r1, [r0]
+	subs r1, #0x18
+	ldrb r2, [r0, #1]
+	subs r2, #0x74
+	adds r0, r4, #0
+	bl sub_08009A70
+	ldr r0, [r5]
+	adds r0, #0xac
+	ldr r1, [r0]
+	adds r0, r4, #0
+	bl sub_08009A78
+	adds r0, r4, #0
+	movs r1, #9
+	bl sub_08009AB4
+	ldr r1, _0804052C @ =0x0809CA9C
+	ldr r2, _08040530 @ =0x0809CA94
+	adds r0, r4, #0
+	movs r3, #0
+	bl sub_08009ACC
+	adds r0, r4, #0
+	movs r1, #0xff
+	bl sub_08009B40
+	ldr r1, [r5]
+	adds r0, r1, #0
+	adds r0, #0x9c
+	str r4, [r0]
+	movs r2, #0x28
+	ldrsh r0, [r1, r2]
+	ldr r1, _08040534 @ =sub_080403B8
+	bl sub_08007BA0
+	bl sub_08040318
+	pop {r3, r4}
+	mov r8, r3
+	mov sb, r4
+	pop {r4, r5, r6, r7}
+	pop {r0}
+	bx r0
+	.align 2, 0
+_08040524: .4byte 0x08089FF0
+_08040528: .4byte 0x030013CC
+_0804052C: .4byte 0x0809CA9C
+_08040530: .4byte 0x0809CA94
+_08040534: .4byte sub_080403B8
+
+	thumb_func_start sub_08040538
+sub_08040538: @ 0x08040538
+	bx lr
+	.align 2, 0
+
+	thumb_func_start sub_0804053C
+sub_0804053C: @ 0x0804053C
+	push {r4, r5, lr}
+	bl sub_08007BD4
+	adds r5, r0, #0
+	ldrh r0, [r5, #2]
+	adds r0, #1
+	strh r0, [r5, #2]
+	ldr r0, _080405A4 @ =0x08089FF0
+	ldrb r2, [r5, #4]
+	lsls r2, r2, #4
+	adds r2, r2, r0
+	ldrb r1, [r2]
+	ldrb r3, [r5, #5]
+	lsls r3, r3, #4
+	adds r3, r3, r0
+	ldrb r0, [r3]
+	subs r0, r0, r1
+	ldrh r4, [r5, #2]
+	muls r0, r4, r0
+	adds r1, r1, r0
+	ldrb r2, [r2, #1]
+	ldrb r0, [r3, #1]
+	subs r0, r0, r2
+	muls r0, r4, r0
+	adds r2, r2, r0
+	ldr r4, _080405A8 @ =0x030013CC
+	ldr r0, [r4]
+	adds r0, #0x9c
+	ldr r0, [r0]
+	subs r1, #0x18
+	lsls r1, r1, #0x10
+	asrs r1, r1, #0x10
+	subs r2, #0x74
+	lsls r2, r2, #0x10
+	asrs r2, r2, #0x10
+	bl sub_08009A70
+	ldrh r0, [r5, #2]
+	cmp r0, #0
+	beq _0804059C
+	movs r0, #0
+	strh r0, [r5, #2]
+	ldr r0, [r4]
+	ldrb r1, [r5, #5]
+	adds r0, #0xb5
+	strb r1, [r0]
+	bl sub_08040318
+_0804059C:
+	pop {r4, r5}
+	pop {r0}
+	bx r0
+	.align 2, 0
+_080405A4: .4byte 0x08089FF0
+_080405A8: .4byte 0x030013CC

@@ -2904,7 +2904,7 @@ gGameStateInitFuncs_0807F4C4:
 	.4byte sub_0802A03C  @ shroom city - map
 	.4byte sub_0802B67C  @ shroom city - quests menu
 	.4byte sub_0802CC2C  @ shroom city - characters menu
-	.4byte sub_0802E274  @ shroom city - results -- game shows what you did
+	.4byte sub_0802E274  @ shroom city - diary -- unused
 	.4byte sub_08006B48  @ shroom city - quest building
 	.4byte sub_08019290  @ shroom city - quest game 
 	.4byte sub_0800C0F0  @ minigame attack
@@ -2930,12 +2930,12 @@ gGameStateInitFuncs_0807F4C4:
 	.4byte sub_08066874  @ passport menu
 	.4byte sub_0803BD74  @ shroom city - game end saving screen
 	.4byte sub_0803D820  @ shroom city - quit game/game over options
-	.4byte sub_0805BE1C  @ shroom city - credits related 1 (used when you beat final showdown)
+	.4byte sub_0805BE1C  @ shroom city - credits
 	.4byte sub_08006E64  @ save file initalization/save file loading (shows saving screen if you have no save data) -- BIG NOTE: if the game doesnt do this, itll act like no save data exists
 	.4byte sub_080071B0  @ minigame result saving screen
 	.4byte sub_08064040  @ main menu
 	.4byte sub_0805DB0C  @ bonus board
-	.4byte sub_0803DCA8  @ shroom city - credits related 2 (used when you beat final showdown)
+	.4byte sub_0803DCA8  @ shroom city - Bowsers Pipe House
 	.4byte sub_0806A424  @ credits
 	.4byte sub_0805F494  @ party land 100 player battle
 	.4byte sub_0805F898  @ party land 100 player attack
